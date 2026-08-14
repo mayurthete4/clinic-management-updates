@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.8.0",
+  "latest_version": "1.12.12",
   "download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest_amd64.deb",
   "windows_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/ClinicManagerSetup_latest.exe",
   "android_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest.apk",
-  "release_notes": "Release v1.8.0: freemium plans (Basic/Premium/Platinum), network access QR, cloud sync-on-login, offline recovery key"
+  "release_notes": "First ClinicManager release: walk-in queue, consultation fee collection, cash/UPI, collections dashboard"
 }
