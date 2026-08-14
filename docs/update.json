@@ -1,0 +1,7 @@
+{
+  "latest_version": "1.8.0",
+  "download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest_amd64.deb",
+  "windows_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/ClinicManagerSetup_latest.exe",
+  "android_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest.apk",
+  "release_notes": "Release v1.8.0: freemium plans (Basic/Premium/Platinum), network access QR, cloud sync-on-login, offline recovery key"
+}

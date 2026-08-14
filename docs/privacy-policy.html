@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ClinicManager Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #1a1a1a; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  p, li { font-size: 0.97rem; }
+  .muted { color: #666; font-size: 0.9rem; }
+  code { background: #f2f2f2; padding: 0.1rem 0.35rem; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>ClinicManager Privacy Policy</h1>
+<p class="muted">Applies to the ClinicManager clinic management application (Android, Windows, and Linux).</p>
+
+<h2>1. What ClinicManager is</h2>
+<p>ClinicManager is clinic-operations software: patient records, billing, inventory, and appointments. It runs on a device the clinic controls (a PC, or the clinic's own phone) and stores its data in a local database on that device. This policy explains what data the software handles, where it goes, and who can see it.</p>
+
+<h2>2. Data this software processes</h2>
+<p>Operated by the clinic that installs it, which is the data controller for its own patients:</p>
+<ul>
+  <li><strong>Patient data</strong> - name, phone, address, insurance details, medical records, invoices and payment history. Entered by clinic staff, stored in the local database, never sent to ClinicManager's developer.</li>
+  <li><strong>Staff account data</strong> - username, password (hashed, never stored in plain text), role, and optionally email/phone for password recovery.</li>
+  <li><strong>Google sign-in (optional)</strong> - if a clinic enables "Sign in with Google," ClinicManager receives the signed-in email address from Google to create or match a staff account. No other Google account data is requested.</li>
+</ul>
+
+<h2>3. Cloud backup (optional, off by default)</h2>
+<p>A clinic may choose to enable encrypted cloud backup for multi-device sync and disaster recovery. If enabled:</p>
+<ul>
+  <li>The database is encrypted <strong>on the clinic's own device</strong>, using a key derived from a password only the clinic knows, before anything leaves the device.</li>
+  <li>The cloud server stores only that encrypted blob. It cannot decrypt it, and ClinicManager's developer cannot read patient data out of it.</li>
+  <li>If the clinic loses that password, the backup cannot be recovered by anyone, including the developer. There is no back door.</li>
+</ul>
+
+<h2>4. What the developer can see</h2>
+<p>ClinicManager's developer does <strong>not</strong> have access to patient records, invoices, or medical data on any clinic's device. The only things that may leave a device, and only if the corresponding feature is turned on, are:</p>
+<ul>
+  <li><strong>Software update check</strong> - the app's own version number, to compare against the latest release. No clinic or patient data is included.</li>
+  <li><strong>Entitlement/subscription check</strong> - a random per-install ID (not tied to any patient or device identifier) and the current plan, so the app knows which features this install has paid for.</li>
+  <li><strong>Encrypted cloud backup</strong> - the encrypted blob described in section 3, unreadable without the clinic's password.</li>
+  <li><strong>Optional developer status check-in</strong>, only if the clinic's provider has explicitly configured it - reports plan and version, for support purposes.</li>
+</ul>
+
+<h2>5. Payments</h2>
+<p>On the Google Play version of the app, subscription and credit-pack payments are processed entirely by Google Play Billing; ClinicManager's developer never receives your card or payment details. On directly-sold installs, activation is by a license key issued after payment made directly with the developer, again with no card details passing through the app.</p>
+
+<h2>6. Your rights (Indian Digital Personal Data Protection Act, 2023)</h2>
+<p>The clinic operating this software is the Data Fiduciary for its patients' personal data under the DPDP Act. Patients may contact their clinic directly to access, correct, or request deletion of their data. ClinicManager's developer acts only as a technology provider and does not independently hold or process patient data outside of what is described above.</p>
+
+<h2>7. Data retention and deletion</h2>
+<p>Patient and clinic data is retained on the clinic's device (and in encrypted cloud backup, if enabled) for as long as the clinic uses the software. Uninstalling the app does not delete the runtime data folder by default; a clinic can request full deletion via Admin &gt; Backups &gt; Factory Reset within the app, or by deleting the app's data directory.</p>
+
+<h2>8. Contact</h2>
+<p>
+  Software provider: ClinicManager.<br />
+  For questions about this policy or the software itself, contact the developer through the support channel provided at purchase.
+</p>
+
+<p class="muted">This policy covers the ClinicManager application software. It does not cover third-party services a clinic independently integrates (e.g. its own WhatsApp Business account, its own payment gateway). The same text is also shown in-app at <code>/privacy-policy</code> once the app is running.</p>
+</body>
+</html>
