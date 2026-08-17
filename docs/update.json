@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.13.3",
+  "latest_version": "1.13.4",
   "download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest_amd64.deb",
   "windows_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/ClinicManagerSetup_latest.exe",
   "android_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest.apk",
-  "release_notes": "Open as an app window, not a console and a browser tab\n\nClicking the Windows shortcut no longer puts a black console window on\nscreen, and the clinic opens in its own application window - no tabs, no\naddress bar, its own taskbar button - instead of as one more tab in\nwhatever browser was already open. This is what Android and Linux already\ndid; Windows was the odd one out.\n\nTwo clock fixes for clinics in India, both affecting the hours between\nmidnight and 05:30 when the local date and the UTC date differ: the\nfifteen-day trial was advertised as ending in fourteen days, and Start New\nSession did nothing at all - the next patient still got the next number."
+  "release_notes": "Stop the console window flashing on every launch\n\nA black window no longer blinks on screen when the app starts. Two console\nprograms were being run before the app had drawn anything: the machine GUID\nwas read by shelling out to reg query, and platform.system() quietly runs\ncmd /c ver on Windows. Both are now read without starting a process."
 }
