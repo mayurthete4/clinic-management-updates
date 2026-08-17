@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.13.4",
+  "latest_version": "1.13.5",
   "download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest_amd64.deb",
   "windows_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/ClinicManagerSetup_latest.exe",
   "android_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest.apk",
-  "release_notes": "Stop the console window flashing on every launch\n\nA black window no longer blinks on screen when the app starts. Two console\nprograms were being run before the app had drawn anything: the machine GUID\nwas read by shelling out to reg query, and platform.system() quietly runs\ncmd /c ver on Windows. Both are now read without starting a process."
+  "release_notes": "Stop platform.node() from spawning cmd.exe\n\nThe flash is gone. socket.gethostname() instead of platform.node()."
 }
