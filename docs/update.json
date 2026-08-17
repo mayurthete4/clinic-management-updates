@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.13.7",
+  "latest_version": "1.13.8",
   "download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest_amd64.deb",
   "windows_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/ClinicManagerSetup_latest.exe",
   "android_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest.apk",
-  "release_notes": "Patch platform._syscmd_ver before Flask import"
+  "release_notes": "Doctors can now sign in on their own device\n\nA doctor's login previously worked only on the device the admin created\nit on. Their email address now becomes their sign-in identity, the same\nway a staff member's already did, so they can sign in on their own\nphone or laptop with just the username and password they were given -\nno cloud password to pass around. Editing a doctor keeps that identity\nin step.\n\nAlso fixes buttons on the Walk-In Queue and Collections pages turning\ninvisible in light mode when the operating system itself was set to\ndark."
 }
