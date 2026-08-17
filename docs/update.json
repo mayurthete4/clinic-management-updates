@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.13.6",
+  "latest_version": "1.13.7",
   "download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest_amd64.deb",
   "windows_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/ClinicManagerSetup_latest.exe",
   "android_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest.apk",
-  "release_notes": "Monkey-patch platform._syscmd_ver to stop import-time cmd.exe spawns"
+  "release_notes": "Patch platform._syscmd_ver before Flask import"
 }
