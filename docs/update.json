@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.13.10",
+  "latest_version": "1.13.11",
   "download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest_amd64.deb",
   "windows_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/ClinicManagerSetup_latest.exe",
   "android_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest.apk",
-  "release_notes": "v1.13.10: IPD admissions, ward/bed management, visit types, queue/nav cleanup"
+  "release_notes": "v1.13.11: Fix CSRF false-positive, improve sync poll, reorder auth checks"
 }
