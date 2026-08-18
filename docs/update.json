@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.13.9",
+  "latest_version": "1.13.10",
   "download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest_amd64.deb",
   "windows_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/ClinicManagerSetup_latest.exe",
   "android_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest.apk",
-  "release_notes": "Family numbers, a queue that unsticks itself, and live updates\n\nOne mobile number now works for a whole family. Registering a new name\non a number already on file creates that family member instead of\nsilently handing back whoever registered first, so a daughter's visit\nno longer lands on her father's history. Self check-in asks which\nmember is checking in rather than guessing.\n\nThe walk-in queue no longer jams when a patient is called and doesn't\nwalk in: mark them \"No show\" to free the cabin, and \"Back to queue\" if\nthey turn up a few minutes later - same token, same place in line, so\nthey are never billed twice. The next patient can be called straight\nfrom the badge that names them, and the front desk can see at a glance\nwho is in and how long they have been in.\n\nStatus tabs and a sort on the queue board, matching the appointments\npage.\n\nBoards and lists now refresh themselves when another device makes a\nchange, while leaving half-typed forms alone - and saving your own work\nno longer reports itself as an update from somewhere else.\n\nThe day's takings have moved off reception's queue screen; they are\nstill on Collections and Day Close."
+  "release_notes": "v1.13.10: IPD admissions, ward/bed management, visit types, queue/nav cleanup"
 }
