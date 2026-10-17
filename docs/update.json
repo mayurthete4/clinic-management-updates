@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.13.21",
+  "latest_version": "1.13.22",
   "download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest_amd64.deb",
   "windows_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/ClinicManagerSetup_latest.exe",
   "android_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest.apk",
-  "release_notes": "ClinicManager 1.13.21\n\nInstall this one rather than 1.13.20.\n\n1.13.20 went out a few hours earlier without a small piece it needed. The\ncloud now declines a backup when it already holds a recent copy - which is\nnormal and means nothing is wrong - but 1.13.20 would read that as a failure\nand warn you that the device was not syncing when it was working perfectly.\n\nEverything in 1.13.20 is included:\n\n- A plan set up for you keeps working even when the cloud cannot be reached,\n  up to the date it was paid through.\n- Deleting a patient hides them instead of destroying them, and every device\n  agrees about it. Every deletion is recorded, with what was removed and who\n  removed it, and kept for five years.\n- A patient's admissions appear on their own history page, however long ago\n  they were discharged.\n- Licence keys can run for one, two or three years.\n\nAnd the fix that matters most for anyone still on an older build: this one\nstops the app uploading its entire database over and over, which is what\nexhausted one clinic's cloud allowance and stopped every device syncing."
+  "release_notes": "ClinicManager 1.13.22\n\nAccepts licenses issued with the new signing key. No other changes; existing licenses keep working."
 }
