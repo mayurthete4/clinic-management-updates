@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.13.22",
+  "latest_version": "1.13.23",
   "download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest_amd64.deb",
   "windows_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/ClinicManagerSetup_latest.exe",
   "android_download_url": "https://github.com/mayurthete4/clinic-management-updates/releases/latest/download/clinicmanager_latest.apk",
-  "release_notes": "ClinicManager 1.13.22\n\nAccepts licenses issued with the new signing key. No other changes; existing licenses keep working."
+  "release_notes": "ClinicManager 1.13.23\n\nClinic and pharmacy on one computer\n- Clinic | Pharmacy workspaces, each with its own menu, dashboard and bills.\n- Pharmacy can trade under its own name, GST number, UPI and logo.\n- Each user can be set to work in the Clinic, the Pharmacy or both.\n\nUsers and permissions\n- New Pharmacist role. The role list follows your products and explains each role.\n- Only Admin accounts can manage users.\n- Cost price and profit are shown only to the owner.\n\nPharmacy\n- Batch-wise stock: earliest expiry sold first, expired stock never sold.\n- Customer returns, barcode labels, thermal receipts, Import medicines from Excel/CSV.\n- Reorder list with purchase order, supplier credit, Schedule H register.\n\nBills\n- New medical-style bill: the screen, the printout and the PDF match.\n- Option to show or hide GST on bills. No bills for INR 0.\n\nEvery day\n- Patient profile page, quick add of patients and customers from any form.\n- Keyboard shortcuts (F2 = New Bill, ? = list), sidebar that keeps its place.\n- Help & Support on the About page.\n\nAlso\n- New plan prices, cloud backup with an end date, user manual (PDF).\n- Bill photo reading removed."
 }
